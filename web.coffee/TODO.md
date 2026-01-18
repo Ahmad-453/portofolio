@@ -1,0 +1,3 @@
+- [x] Fix HTML structure for contact-info items in index.html (move <p> outside <i>)
+- [x] Correct the class name from "secttion-title" to "section-title" in index.html
+- [ ] Test the layout changes in the Contact Us section
